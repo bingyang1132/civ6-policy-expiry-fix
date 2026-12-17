@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Tag="LOC_POLICYEXPIRY_IMMEDIATE_NAME" Language="en_US">
+			<Text>Remove Obsolete Policies Immediately</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICYEXPIRY_IMMEDIATE_DESC" Language="en_US">
+			<Text>When a civic or technology is completed in the middle of a turn (for example by an inspiration or eureka, or granted by an effect or script), policy cards it makes obsolete are removed at once. Off: as in the base game, they stay until the start of your next turn.</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICYEXPIRY_IMMEDIATE_NAME" Language="zh_Hans_CN">
+			<Text>立即移除过期政策</Text>
+		</Replace>
+		<Replace Tag="LOC_POLICYEXPIRY_IMMEDIATE_DESC" Language="zh_Hans_CN">
+			<Text>回合中途完成市政或科技（例如靠鼓舞、尤里卡，或由效果、脚本直接给予）时，被它淘汰的政策卡立即移除。关闭时与原版相同：保留到你下一回合开始。</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>

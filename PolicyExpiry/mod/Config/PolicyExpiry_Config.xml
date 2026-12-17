@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<!-- Advanced setup option, Gathering Storm rules only. Written to the game
+	     configuration as POLICYEXPIRY_IMMEDIATE (bool, default off) and saved with the game. -->
+	<Parameters>
+		<Row Key1="Ruleset" Key2="RULESET_EXPANSION_2" ParameterId="PolicyExpiryImmediate"
+			Name="LOC_POLICYEXPIRY_IMMEDIATE_NAME" Description="LOC_POLICYEXPIRY_IMMEDIATE_DESC"
+			Domain="bool" DefaultValue="0" ConfigurationGroup="Game" ConfigurationId="POLICYEXPIRY_IMMEDIATE"
+			GroupId="AdvancedOptions" SortIndex="2510"/>
+	</Parameters>
+</GameData>

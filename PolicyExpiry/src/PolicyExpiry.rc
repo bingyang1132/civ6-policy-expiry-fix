@@ -1,0 +1,8 @@
+#define CR_NAME "PolicyExpiry"
+#define CR_FILE "PolicyExpiry.dll"
+#define CR_DESC "PolicyExpiry GameCore plugin: policy card expiry timing"
+#define CR_VER_MAJOR 1
+#define CR_VER_MINOR 1
+#define CR_VER_PATCH 0
+#define CR_VER_STR "1.1.0"
+#include "version.rc"
