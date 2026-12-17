@@ -1,6 +1,6 @@
 @echo off
 rem ==========================================================================
-rem  Policy Card Expiry Fix (Compatible) / 政策卡掉卡修复（兼容版） 1.1.0
+rem  Policy Card Expiry Fix (Compatible) / 政策卡掉卡修复（兼容版） 1.2.0
 rem  Builds the plugin and assembles the mod folder.
 rem
 rem    build.cmd <SDK folder of the Civ6DllLoader 1.5.5 release>

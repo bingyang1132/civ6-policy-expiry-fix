@@ -2,9 +2,9 @@
 
 [English](README.en.md)
 
-《文明 VI：风云变幻》模组：修复原版的掉产出 bug：回合开始时只要有政策卡过期，这一回合所有政策卡的加成产出就全部吃不到。基于 [Civ6DllLoader](https://github.com/sociometry/Civ6DllLoader) 的 GameCore 插件，加载器已随附。
+《文明 VI：风云变幻》模组：修复原版的掉产出 bug：回合开始时只要有政策卡过期，或者因为完成奇观等获得政策槽，这一回合所有政策卡的加成产出就全部吃不到。基于 [Civ6DllLoader](https://github.com/sociometry/Civ6DllLoader) 的 GameCore 插件，加载器已随附。
 
-版本 1.1.0。创意工坊：<https://steamcommunity.com/sharedfiles/filedetails/?id=3857527645>
+版本 1.2.0。创意工坊：<https://steamcommunity.com/sharedfiles/filedetails/?id=3857527645>
 
 ## 效果
 
@@ -13,6 +13,7 @@
 装了本模组后：
 
 - 回合开始时要移除的政策卡，**不论原因**（完成市政或科技使其过期、进入或离开黑暗 / 黄金时代、超出卡的可用时代，或上一回合中途就已过期），都照常作用于本回合城市和单位的结算；结算完成之后、玩家和 AI 开始行动之前，再一起移除。
+- 1.2.0 起：回合开始的结算中，如果因为完成奇观、建筑，或文明、领袖等特殊能力获得政策槽、去掉政策槽或改变槽的类型，原版会把槽里的卡全部拿出槽，同样导致这一回合掉产出。装了本模组后，这类槽位变化也等结算完成、玩家和 AI 开始行动之前才生效，结果和原版一致（新的槽位布局、卡已拿出槽、原版的换卡方式照常可用），只是这一回合的产出算上了原来的卡。绝大多数场合已覆盖。你自己回合中途加槽、换卡、政府广场类建筑被毁、世界议会禁卡都照原版处理。
 - 进入你的回合时，过期的卡已经不在槽里，和原版一样可以免费换卡。
 - 哪些卡被哪个市政或科技淘汰、免费换卡规则、政策卡数据、AI 选卡逻辑都不变；AI 和玩家走同一套规则。
 
@@ -26,7 +27,7 @@
 
 1. 二选一：
    - 在创意工坊订阅（链接见本页开头）；
-   - 或从 [Releases](https://github.com/bingyang1132/civ6-policy-expiry-fix/releases) 下载 `PolicyExpiry-1.1.0.zip`，把里面的 `PolicyExpiry` 文件夹解压到游戏的 Mods 文件夹（`文档\My Games\Sid Meier's Civilization VI\Mods\`）。
+   - 或从 [Releases](https://github.com/bingyang1132/civ6-policy-expiry-fix/releases) 下载 `PolicyExpiry-1.2.0.zip`，把里面的 `PolicyExpiry` 文件夹解压到游戏的 Mods 文件夹（`文档\My Games\Sid Meier's Civilization VI\Mods\`）。
 2. 在游戏的“额外内容”里启用 “政策卡掉卡修复（兼容版）”。
 3. 开一局（新游戏或读档都行）。第一次会自动装好加载器 Civ6DllLoader 并提示重启游戏，重启一次即可，以后加载器会自动更新。主菜单右上角齿轮面板里的“启用游戏核心插件”要勾上。
 4. 已经装过加载器的（主菜单右上角有齿轮按钮）：启用后完全退出游戏，再重新启动。
@@ -39,9 +40,9 @@
 - **与不基于 Civ6DllLoader 的 DLL 模组（整体替换游戏核心的模组）不保证兼容；基于 Civ6DllLoader 的 DLL 模组原则上都兼容。遇到 bug 时，请优先检查是否启用了不基于 Civ6DllLoader 的 DLL 模组。**
 - 多人游戏：本模组改变移除政策卡的时机，所有玩家需启用相同的模组。多人游戏没有测试过。
 - 存档：本模组不往存档里写任何东西，开着模组存的档关掉模组也能读，反之亦然。
-- 实机测试（2026-12-16）：单独启用、与文明6性能优化的插件同时启用，功能均正常，加载器日志里没有冲突或拒载。
+- 实机测试（2026-12-16）：单独启用、与文明6性能优化的插件同时启用，功能均正常，加载器日志里没有冲突或拒载。1.2.0 新增的加槽不掉产出还没有实机测试，欢迎反馈。
 
-日志：游戏用户文件夹（文档下的文明6文件夹）里的 `Logs\Civ6DllLoader_Loader.log`。正常时有 `[PolicyExpiry] version 1.1.0 loading` 和 `[PolicyExpiry] active: …` 两行；出问题时，日志里会写明原因。
+日志：游戏用户文件夹（文档下的文明6文件夹）里的 `Logs\Civ6DllLoader_Loader.log`。正常时有 `[PolicyExpiry] version 1.2.0 loading` 和 `[PolicyExpiry] active: …` 两行；出问题时，日志里会写明原因。
 
 ## 致谢
 
@@ -78,4 +79,4 @@ build.cmd <解压目录>\SDK
 
 MIT（[LICENSE](LICENSE)）。不包括随附的两个 Civ6DllLoader 文件，见 [THIRD_PARTY_Civ6DllLoader.txt](THIRD_PARTY_Civ6DllLoader.txt)。
 
-源码对应实现仓库的提交 `a87ca19`（2026-12-16）。
+源码对应实现仓库的提交 `7b9f9c1`（2026-12-16）。

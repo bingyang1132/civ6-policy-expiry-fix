@@ -11,7 +11,7 @@
 - **访问限制**：由工具强制执行，每一次工具调用都有记录。
 - **可核验**：全过程的完整记录已归档，经得起检验。需要核验的话，请在本仓库开 issue 联系作者。
 
-本仓库的源码对应实现仓库的提交 `a87ca19`（2026-12-16）。
+本仓库的源码对应实现仓库的提交 `7b9f9c1`（2026-12-16）。
 
 ## English
 
@@ -22,4 +22,4 @@ This mod (Policy Card Expiry Fix (Compatible)) and its sister mod [Expanded City
 - **Access limits**: enforced by tooling; every tool call was logged.
 - **Verifiable**: the full trace of the process is archived and available for verification. To ask for it, open an issue in this repository.
 
-The source in this repository corresponds to commit `a87ca19` (2026-12-16) of the implementation repository.
+The source in this repository corresponds to commit `7b9f9c1` (2026-12-16) of the implementation repository.
