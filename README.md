@@ -46,7 +46,7 @@
 
 ## 致谢
 
-感谢 PhantomJ_M 对模组社区的贡献。PhantomJ_M 的 [Policy Obsolescence Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=3673097433) 和新的 Civ6DllLoader 框架不兼容。本模组是完全独立的实现，目的是兼容 Civ6DllLoader，让大家可以同时启用性能优化和这个功能。独立实现的说明见 [CLEANROOM.md](CLEANROOM.md)，功能需求见 [REQUIREMENTS.md](REQUIREMENTS.md)。
+感谢 PhantomJ_M 对模组社区的贡献。PhantomJ_M 的 [Policy Obsolescence Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=3673097433) 和 Civ6DllLoader 框架不兼容。本模组是完全独立的实现，目的是兼容 Civ6DllLoader，让大家可以同时启用性能优化和这个功能。独立实现的说明见 [CLEANROOM.md](CLEANROOM.md)，功能需求见 [REQUIREMENTS.md](REQUIREMENTS.md)。
 
 Civ6DllLoader 的薄壳和加载器本体经加载器作者同意随附（原样未改，见 [THIRD_PARTY_Civ6DllLoader.txt](THIRD_PARTY_Civ6DllLoader.txt)）：<https://github.com/sociometry/Civ6DllLoader>。
 

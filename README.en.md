@@ -46,7 +46,7 @@ Log: `Logs\Civ6DllLoader_Loader.log` in the game's user folder (the Civilization
 
 ## Thanks
 
-Thanks to PhantomJ_M for their contributions to the mod community. PhantomJ_M's [Policy Obsolescence Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=3673097433) is not compatible with the new Civ6DllLoader framework. This mod is a completely independent implementation whose purpose is compatibility with Civ6DllLoader, so that players can use the performance optimizations and this feature together. About the independent implementation: [CLEANROOM.md](CLEANROOM.md); functional requirements: [REQUIREMENTS.md](REQUIREMENTS.md).
+Thanks to PhantomJ_M for their contributions to the mod community. PhantomJ_M's [Policy Obsolescence Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=3673097433) is not compatible with the Civ6DllLoader framework. This mod is a completely independent implementation whose purpose is compatibility with Civ6DllLoader, so that players can use the performance optimizations and this feature together. About the independent implementation: [CLEANROOM.md](CLEANROOM.md); functional requirements: [REQUIREMENTS.md](REQUIREMENTS.md).
 
 Civ6DllLoader's shell and runtime are included with the loader author's permission (unchanged, see [THIRD_PARTY_Civ6DllLoader.txt](THIRD_PARTY_Civ6DllLoader.txt)): <https://github.com/sociometry/Civ6DllLoader>.
 
